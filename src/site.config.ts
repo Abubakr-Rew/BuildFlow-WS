@@ -27,10 +27,10 @@ export interface SiteConfig {
 
 export const siteConfig: SiteConfig = {
   siteName: 'BuildFlow',
-  siteUrl: 'https://example.com', // TODO: real site address after deploying
-  telegramUsername: 'buildflow_todo', // TODO: real Telegram username
-  whatsappNumber: '996000000000', // TODO: real WhatsApp number
-  email: 'todo@example.com', // TODO: real contact email
+  siteUrl: 'https://buildbetter-fawn.vercel.app',
+  telegramUsername: 'rewennx8l',
+  whatsappNumber: '996505632333',
+  email: 'rewextra9@gmail.com',
   messages: {
     pilot: 'Здравствуйте! Хочу бесплатный пилот BuildFlow.',
     interview: 'Здравствуйте! Готов поговорить о BuildFlow.',
