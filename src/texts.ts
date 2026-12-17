@@ -6,7 +6,7 @@ import { typographAll } from './lib/typograph';
  */
 export const texts = typographAll({
   meta: {
-    title: 'BuildFlow — фото-отчёт с объекта за 2 минуты',
+    title: 'BuildFlow',
     description:
       'Прораб отправляет фото-отчёт за 2 минуты, владелец видит ленту по каждому объекту. Ищем строительные компании в Бишкеке для бесплатного пилота.',
     ogImageAlt: 'BuildFlow: знайте, что сделано на объекте, в тот же день',
@@ -114,11 +114,6 @@ export const texts = typographAll({
     telegram: 'Telegram',
     whatsapp: 'WhatsApp',
     email: 'Почта',
-  },
-  about: {
-    label: 'О проекте',
-    title: 'Кто делает BuildFlow',
-    text: 'Проект делает студент-программист из Бишкека. Мы только начинаем и хотим сделать инструмент, который действительно нужен на стройке.',
   },
   footer: {
     nameNote: 'BuildFlow: рабочее название.',

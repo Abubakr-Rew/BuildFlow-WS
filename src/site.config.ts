@@ -1,5 +1,5 @@
 /**
- * Site settings: address, contacts, prefilled messages and optional author info.
+ * Site settings: address, contacts and prefilled messages.
  * Every value marked TODO is a placeholder. Replace it before publishing;
  * the build prints a warning while placeholders are still in place.
  */
@@ -17,27 +17,17 @@ export interface SiteConfig {
     pilot: string;
     interview: string;
   };
-  /** Optional. An empty value hides that part of the "О проекте" section. */
-  author: {
-    name: string;
-    /** Path to a square photo inside public/, for example '/author.jpg'. */
-    photo: string;
-  };
 }
 
 export const siteConfig: SiteConfig = {
   siteName: 'BuildFlow',
-  siteUrl: 'https://example.com', // TODO: real site address after deploying
-  telegramUsername: 'buildflow_todo', // TODO: real Telegram username
-  whatsappNumber: '996000000000', // TODO: real WhatsApp number
-  email: 'todo@example.com', // TODO: real contact email
+  siteUrl: 'https://buildbetter-fawn.vercel.app',
+  telegramUsername: 'rewennx8l',
+  whatsappNumber: '996505632333',
+  email: 'rewextra9@gmail.com',
   messages: {
     pilot: 'Здравствуйте! Хочу бесплатный пилот BuildFlow.',
     interview: 'Здравствуйте! Готов поговорить о BuildFlow.',
-  },
-  author: {
-    name: '', // TODO: optional author name
-    photo: '', // TODO: optional author photo, e.g. '/author.jpg'
   },
 };
 

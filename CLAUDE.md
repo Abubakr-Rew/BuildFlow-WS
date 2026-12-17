@@ -31,7 +31,7 @@ Astro 7 (static output), Tailwind CSS 4 via `@tailwindcss/vite`, strict TypeScri
 
 ## Where things live
 
-- `src/site.config.ts` holds `siteUrl`, contacts, prefilled messages and the optional author.
+- `src/site.config.ts` holds `siteUrl`, contacts and prefilled messages.
   - The origin of `siteUrl` becomes Astro `site` and its path becomes `base`.
   - Placeholders are marked `// TODO`, and the build warns while they remain.
 - `src/texts.ts` holds all visible copy. `typographAll()` adds non-breaking spaces after short words.
