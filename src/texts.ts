@@ -115,11 +115,6 @@ export const texts = typographAll({
     whatsapp: 'WhatsApp',
     email: 'Почта',
   },
-  about: {
-    label: 'О проекте',
-    title: 'Кто делает BuildFlow',
-    text: 'Проект делает студент-программист из Бишкека. Мы только начинаем и хотим сделать инструмент, который действительно нужен на стройке.',
-  },
   footer: {
     nameNote: 'BuildFlow: рабочее название.',
     city: 'Бишкек',

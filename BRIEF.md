@@ -56,6 +56,7 @@ PAGE STRUCTURE AND COPY (Russian, use as written, you may polish wording slightl
      interview: "Здравствуйте! Готов поговорить о BuildFlow."
    - All values come from the config file.
 8. About
+   - Update 2026-12-17: removed at the owner's request. The page has no About section and the config has no author fields.
    - "Проект делает студент-программист из Бишкека. Мы только начинаем и хотим сделать инструмент, который действительно нужен на стройке."
    - Name and photo are optional: leave a TODO in the config; if empty, show nothing in their place.
 9. Footer

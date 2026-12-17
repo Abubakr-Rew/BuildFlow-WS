@@ -1,5 +1,5 @@
 /**
- * Site settings: address, contacts, prefilled messages and optional author info.
+ * Site settings: address, contacts and prefilled messages.
  * Every value marked TODO is a placeholder. Replace it before publishing;
  * the build prints a warning while placeholders are still in place.
  */
@@ -17,12 +17,6 @@ export interface SiteConfig {
     pilot: string;
     interview: string;
   };
-  /** Optional. An empty value hides that part of the "О проекте" section. */
-  author: {
-    name: string;
-    /** Path to a square photo inside public/, for example '/author.jpg'. */
-    photo: string;
-  };
 }
 
 export const siteConfig: SiteConfig = {
@@ -34,10 +28,6 @@ export const siteConfig: SiteConfig = {
   messages: {
     pilot: 'Здравствуйте! Хочу бесплатный пилот BuildFlow.',
     interview: 'Здравствуйте! Готов поговорить о BuildFlow.',
-  },
-  author: {
-    name: '', // TODO: optional author name
-    photo: '', // TODO: optional author photo, e.g. '/author.jpg'
   },
 };
 
